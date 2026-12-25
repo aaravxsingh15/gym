@@ -1,0 +1,12 @@
+node_modules
+dist
+.env*
+!.env.example
+.vercel
+test-results
+playwright-report
+!.env.production
+android/keystore.properties
+*.jks
+*.keystore
+release/
